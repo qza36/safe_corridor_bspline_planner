@@ -1,0 +1,9 @@
+<library path="sc_bspline_planner_plugin">
+    <class name="safety_corridor_bspline_planner/SCBsplinePlanner"
+           type="safety_corridor_bspline_planner::SCBsplinePlanner"
+           base_class_type="nav2_core::GlobalPlanner">
+        <description>
+            A global planner based on Safety Corridors and B-Splines.
+        </description>
+    </class>
+</library>
